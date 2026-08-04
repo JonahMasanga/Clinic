@@ -1,0 +1,19 @@
+# Environment variables
+.env
+*.env
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# Firebase private keys
+serviceAccountKey.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
